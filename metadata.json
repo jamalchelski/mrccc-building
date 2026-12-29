@@ -1,0 +1,6 @@
+{
+  "name": "MRCCC Siloam Semanggi - Media Pembelajaran Teknisi Gedung",
+  "description": "Aplikasi Fullstack Media Pembelajaran & Peta 3D Area Prioritas Teknisi Gedung MRCCC Siloam Semanggi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
